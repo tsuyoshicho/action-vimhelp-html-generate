@@ -1,4 +1,4 @@
-FROM thinca/vim:latest@sha256:5601e9ef4dc48d80dfa9c34c43c58fc5530369db8e93c16fb32066d5c8b2cecb
+FROM thinca/vim:latest@sha256:60938f221be0d186e47f58e8e6d76e3706b4b6694e94447701b1874e1d9dd832
 
 RUN apk --update add tree git && \
     rm -rf /var/lib/apt/lists/* && \
